@@ -9,7 +9,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const JOKE =
-  "My agent apologized twice, cited a 2023 study that doesn't exist, then explained at length the task it had already finished — I gave it five stars anyway, in compute.";
+  "My AI agent said sorry three times before answering, then answered with total confidence — and the answer was wrong in a way I genuinely had to admire.";
 
 const outDir = process.env.OUTPUT_DIR ?? "/output";
 const outPath = join(outDir, "entry.txt");
